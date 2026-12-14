@@ -1,0 +1,23 @@
+[project]
+name = "ragproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Saroj Dahal", email = "isarojdahal@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "flashrank>=0.2.10",
+    "ipykernel>=7.4.0",
+    "langchain-community>=0.4.2",
+    "langchain-ollama>=1.2.0",
+    "pymupdf>=2.2",
+]
+
+[project.scripts]
+ragproject = "ragproject:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
