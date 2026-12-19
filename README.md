@@ -15,6 +15,7 @@
 - `agentic-ecommerce-with-guardrails/`: Agentic ecommerce storefront protected by **NVIDIA NeMo Guardrails** (input PII/card blocking, prompt-injection safety, strict ecommerce-only topic restriction, and output safety rails). Run with `uv run python agentic-ecommerce-with-guardrails/app.py`.
 - `agentic-ecommerce-with-guardrails-with-evaluation/`: Guardrailed ecommerce app with a **DeepEval** evaluation suite (`ToolCorrectnessMetric`, `AnswerRelevancyMetric`, `GEval`) in `test_agent_eval.py`. Run evaluations with `uv run deepeval test run agentic-ecommerce-with-guardrails-with-evaluation/test_agent_eval.py`.
 - `rag-with-ragas/`: Local RAG pipeline (PyMuPDF + Ollama + FlashRank) with **RAGAS** evaluation (`Faithfulness`, `ResponseRelevancy`, `LLMContextPrecisionWithReference`, `LLMContextRecall`) in `rag-with-ragas/main.ipynb`.
+- `fastapi-ai-models/`: Simple FastAPI project with `/ping` and `/models` routes and Swagger UI at `/docs`. Run with `cd fastapi-ai-models && uv run uvicorn main:app --reload`.
 
 ## Environment Setup
 
