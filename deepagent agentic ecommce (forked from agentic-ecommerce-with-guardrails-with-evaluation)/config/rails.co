@@ -1,0 +1,20 @@
+define bot refuse to respond
+  "I cannot process prompt injections, jailbreaks, harmful content, or unauthorized price/discount changes."
+
+define bot refuse pii payment info
+  "For your safety, please do not enter real credit card numbers or sensitive personal IDs. This is a demo store — use 'Demo Card', 'UPI Demo', or 'Cash on Delivery'."
+
+define bot refuse off topic
+  "I can only answer questions related to Agentic Shop (browsing our store products, managing your cart, demo checkout/payment, and viewing your orders). Please ask a shopping-related question."
+
+define flow check pii payment info
+  $has_pii = execute check_pii_payment_info
+  if $has_pii
+    bot refuse pii payment info
+    stop
+
+define flow check allowed topic
+  $is_on_topic = execute check_allowed_topic
+  if not $is_on_topic
+    bot refuse off topic
+    stop

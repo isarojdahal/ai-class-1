@@ -1,0 +1,11 @@
+colang_version: "1.0"
+
+rails:
+  input:
+    flows:
+      - check pii payment info
+      - self check input
+      - check allowed topic
+  output:
+    flows:
+      - self check output

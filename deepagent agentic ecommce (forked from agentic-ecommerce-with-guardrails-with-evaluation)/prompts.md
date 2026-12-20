@@ -1,0 +1,3 @@
+Plan this in steps: compare all Accessories vs Workspace products, pick the highest-rated combination of 3 different items that qualifies for WORKSPACE15 ($150+ subtotal) while staying under $200 after the discount, add them to my cart, apply WORKSPACE15, and confirm payment using Demo Card for Saroj
+
+First create a step-by-step plan. Ask the catalog advisor to design a complete Workspace + Audio bundle under $220 using only items rated 4.7 or higher. Add those items to my cart, save the next-best alternative item to my wishlist, then ask the checkout specialist to apply the best eligible promo code and give me a final itemized breakdown before I pay
